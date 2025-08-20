@@ -1,0 +1,21 @@
+<%- include('partials/header') %>
+<%- include('partials/homenavbar') %>
+<body>
+    <div class="container">
+        <hr>
+        <h1>Artigos disponíveis</h1>
+        <hr>
+        <% articles.forEach((article) => { %>
+            <div class="card">
+                <div class="card-header">
+                    <h2><%= article.title %></h2>
+                </div>
+                <div class="card-body">
+                    <a href="/<%= article.slug %>" class="btn btn-primary">Ler artigo</a>
+                </div>
+            </div>
+            <br>
+        <% }) %>
+    </div>
+</body>
+<%- include('partials/footer') %>
